@@ -27,7 +27,39 @@ h1 {
   color: #333;
   margin-bottom: 20px;
 }
+/* Task list */
+li {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+    padding: 10px;
+    background: #f1f1f1;
+    border-radius: 8px;
+}
 
+/* Complete ayina task meeda line kosam */
+.completed span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Buttons */
+.completeBtn {
+    background: green;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-right: 5px;
+}
+
+.deleteBtn {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
 .input-section {
   display: flex;
   gap: 10px;
