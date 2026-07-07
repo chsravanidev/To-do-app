@@ -9,6 +9,7 @@ function addTask() {
   const li = document.createElement('li');
   li.innerHTML = `
     <span>${taskText}</span>
+    <button class="completeBtn">Done</button>
     <button class="deleteBtn">Delete</button>
   `;
   
@@ -16,7 +17,10 @@ function addTask() {
   li.querySelector('.deleteBtn').addEventListener('click', function() {
     li.remove();
   });
-  
+  // Complete button logic
+li.querySelector('.completeBtn').addEventListener('click', function() {
+    li.classList.toggle('completed');
+});
   taskList.appendChild(li);
   taskInput.value = '';
 }
